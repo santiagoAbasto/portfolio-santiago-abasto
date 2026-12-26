@@ -4797,9 +4797,9 @@ Un monolito Laravel que reúne el sitio público, un CMS completo y una **zona p
 
 <img src="docs/readme/tag-evidencia.svg" height="28" alt="Participación y evidencia">
 
-- **Participación:** desarrollo integral; único autor en el historial de git.
+- **Participación:** rediseño del asesor técnico con IA (zona de clientes); colaboración en el proyecto.
 - **Producción:** sitio en [aiq.com.ar](https://aiq.com.ar/); el asesor con IA funciona en la zona privada de clientes (`/zona-clientes`, con usuario), verificado el 16-11-2026.
-- **Código:** [público en GitHub](https://github.com/santiagoAbasto/AIQ).
+- **Código:** [repositorio en GitHub](https://github.com/santiagoAbasto/AIQ).
 
 <details>
 <summary><img src='docs/readme/ic-diagramas.svg' width='16' height='16' alt=''> <b>Ver 4 diagramas y flujos</b></summary>

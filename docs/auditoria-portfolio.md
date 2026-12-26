@@ -53,7 +53,7 @@ El enlace de LinkedIn responde 999 a cualquier petición automática (bloqueo de
 | Moldpack | Moldpack | moldpack.com.ar → 200; sus recursos coinciden con el repo | Privado | Único autor, 14 commits del sistema vigente | Laravel 13 · PHP 8.5 · React 19 · Inertia 3 · MySQL 8 |
 | Locoton | Locoton (según el autor) | **Pendiente**: la documentación dice que corre en local | Privado | Desarrollo integral | Laravel 13 · Vue 3.5 · Inertia 3 · TS · MySQL 9.6 |
 | Ninth Group | Ninth Group | ninthgroup.bo → 200 | Privado | Único autor, 42 commits | Laravel 13 · PHP 8.5 · React 19 · MySQL 8.4 · Redis 8 |
-| AIQ | AIQ | aiq.com.ar → 200; zona de clientes → login; captura del autor | Público | Único autor | Laravel 12 · Vue 3 · Inertia 2 · MySQL · Gemini |
+| AIQ | AIQ | aiq.com.ar → 200; zona de clientes → login; captura del autor | Público | Rediseño del asesor con IA (participación) | Laravel 12 · Vue 3 · Inertia 2 · MySQL · Gemini |
 | CalendarioW | CalendarioW | **Sin despliegue**: corre en local | Privado | Producto de BurrowLabs; único autor | Laravel 13 · React 19 · Flutter · PostgreSQL 17 · Supabase |
 
 **Identidades de git.** En Apple Boss aparecen «User» y «AppleBoss» además del nombre del autor: «User» sale de las mismas máquinas que también firman como el autor (nombre de git sin configurar) y «AppleBoss» es el equipo de su empresa. Los otros siete repositorios tienen un solo autor. No se encontró trabajo en colaboración en los ocho casos.

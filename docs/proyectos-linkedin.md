@@ -46,7 +46,7 @@ Los ocho casos que representan mi trabajo, con textos verificados (16-11-2026). 
 - **Documentación:** https://github.com/santiagoAbasto/portfolio-santiago-abasto#odessa-oil
 - **Imagen recomendada:** A `assets/portfolio/projects/odessa-oil/producto-1200x630.png` · B `assets/portfolio/projects/odessa-oil/arquitectura-1200x630.png`
 - **Aptitudes:** Laravel · React.js · TypeScript · Trazabilidad · Arquitectura multiempresa
-- **Asociación:** A confirmar: Burrow Labs o trabajo independiente para Odessa Oil
+- **Asociación:** Desarrollador del sistema (Santiago Abasto)
 - **Miniatura:** reemplazar las dos vistas previas siguiendo la guía de reinserción.
 
 ## 4. Moldpack
@@ -58,7 +58,7 @@ Los ocho casos que representan mi trabajo, con textos verificados (16-11-2026). 
 - **Documentación:** https://github.com/santiagoAbasto/portfolio-santiago-abasto#moldpack
 - **Imagen recomendada:** A `assets/portfolio/projects/moldpack/producto-1200x630.png` · B `assets/portfolio/projects/moldpack/arquitectura-1200x630.png`
 - **Aptitudes:** Laravel · React.js · Facturación electrónica · Comercio B2B · Logística
-- **Asociación:** A confirmar: Burrow Labs o trabajo independiente para Moldpack
+- **Asociación:** Desarrollador del sistema (Santiago Abasto)
 - **Miniatura:** reemplazar las dos vistas previas siguiendo la guía de reinserción.
 
 ## 5. Locoton
@@ -82,7 +82,7 @@ Los ocho casos que representan mi trabajo, con textos verificados (16-11-2026). 
 - **Documentación:** https://github.com/santiagoAbasto/portfolio-santiago-abasto#ninth-group
 - **Imagen recomendada:** A `assets/portfolio/projects/ninth-group/producto-1200x630.png` · B `assets/portfolio/projects/ninth-group/arquitectura-1200x630.png`
 - **Aptitudes:** Laravel · React.js · CRM · Bienes raíces · Redis
-- **Asociación:** A confirmar: Burrow Labs o trabajo independiente para Ninth Group
+- **Asociación:** Desarrollador del sistema (Santiago Abasto)
 - **Miniatura:** reemplazar las dos vistas previas siguiendo la guía de reinserción.
 
 ## 7. AIQ
@@ -94,7 +94,7 @@ Los ocho casos que representan mi trabajo, con textos verificados (16-11-2026). 
 - **Documentación:** https://github.com/santiagoAbasto/portfolio-santiago-abasto#aiq
 - **Imagen recomendada:** A `assets/portfolio/projects/aiq/producto-1200x630.png` · B `assets/portfolio/projects/aiq/arquitectura-1200x630.png`
 - **Aptitudes:** Laravel · Vue.js · Google Gemini · Inteligencia artificial generativa · Gestión del conocimiento
-- **Asociación:** A confirmar: Burrow Labs o trabajo independiente para AIQ
+- **Asociación:** Participación — rediseño del asesor con IA (Santiago Abasto)
 - **Miniatura:** reemplazar las dos vistas previas siguiendo la guía de reinserción.
 
 ## 8. CalendarioW
@@ -113,4 +113,4 @@ Los ocho casos que representan mi trabajo, con textos verificados (16-11-2026). 
 
 - **Locoton:** URL pública en producción. La documentación del repositorio dice que corre en local; hasta confirmarla, publica solo el elemento B.
 - **CalendarioW:** no tiene aplicación pública; publica solo el elemento B.
-- **Asociación laboral** de Odessa Oil, Moldpack, Ninth Group, AIQ y Locoton: confirmar si se hicieron como Burrow Labs o como trabajo independiente.
+- **Asociación laboral** de Locoton: confirmar si se hizo como Burrow Labs o como trabajo independiente (los demás ya están confirmados: Odessa, Moldpack y Ninth Group los desarrolló Santiago; en AIQ participó con el rediseño del asesor con IA).

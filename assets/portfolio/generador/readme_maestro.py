@@ -96,9 +96,9 @@ EVIDENCE = {
         "**Código:** privado.",
     ],
     "AIQ": [
-        "**Participación:** desarrollo integral; único autor en el historial de git.",
+        "**Participación:** rediseño del asesor técnico con IA (zona de clientes); colaboración en el proyecto.",
         "**Producción:** sitio en [aiq.com.ar](https://aiq.com.ar/); el asesor con IA funciona en la zona privada de clientes (`/zona-clientes`, con usuario), verificado el 16-11-2026.",
-        "**Código:** [público en GitHub](https://github.com/santiagoAbasto/AIQ).",
+        "**Código:** [repositorio en GitHub](https://github.com/santiagoAbasto/AIQ).",
     ],
     "CalendarioW": [
         "**Participación:** desarrollo integral; único autor en el historial de git.",
